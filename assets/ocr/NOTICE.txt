@@ -1,0 +1,7 @@
+These files enable on-device English model label reading. No CDN requests.
+tesseract.js 6.0.1 (https://github.com/naptha/tesseract.js), Apache-2.0
+tesseract.js-core 6.1.2 (https://github.com/naptha/tesseract.js-core), Apache-2.0
+English Tesseract language data, 4.0.0_best_int, uncompressed from
+@tesseract.js-data/eng 1.0.0, https://github.com/naptha/tessdata
+See https://github.com/tesseract-ocr/tessdata_fast (Apache-2.0).
+See adjacent license and attribution files.
