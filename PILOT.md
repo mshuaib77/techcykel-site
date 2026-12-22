@@ -6,6 +6,10 @@ The existing HTML site uses a revised homepage, a separate `/equipment-evaluatio
 
 The hosted private visual preview runs the same rules inside the browser. It shows both original service forms for testing. The preview checks entries locally and links to TechCykel for real service requests. In this source package the browser uses the real server endpoint and retains the original Netlify service forms. Evaluation has no account, persistent inventory database or automatic spreadsheet writes. Feedback opens an email draft. Only the tester can send it.
 
+## Homepage check
+
+Look for the pickup form first, followed on phones by the evaluation panel. Open **Preview an evaluation**. The sample stays available even when the evaluator is off. A ready, gated preview offers **Open private beta**. The local Node preview offers **Open local demo**. The sample itself never runs an evaluation or submits form details.
+
 ## Test the existing Netlify project
 
 1. Confirm the production branch in the existing Netlify project. Keep `phase-a` separate. Confirm Deploy Previews are enabled for the repository before opening a pull request. Check who can see this repository and its previews.

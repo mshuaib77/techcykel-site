@@ -3,16 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TechCykel | Equipment Evaluation, E-Waste Pickup &amp; Data Destruction NYC</title>
+  <title>TechCykel | E-Waste Pickup &amp; Secure Data Destruction in NYC</title>
 
-  <meta name="description" content="Evaluate used electronics by model or photo. Compare resale and recycling options, schedule qualifying e-waste pickup or request secure data destruction in NYC." />
-
+  <meta name="description" content="Request electronics pickup in NYC and Mount Vernon, check accepted items, or arrange secure data and document destruction. Pickup is free for qualifying items." />
 
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://techcykel.com/" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="TechCykel | Equipment Evaluation &amp; NYC Electronics Recycling" />
+  <meta property="og:title" content="TechCykel | E-Waste Pickup &amp; Electronics Recycling in NYC" />
   <meta property="og:description" content="Mobile data destruction, secure document destruction, IT asset disposal, free qualifying e-waste pickup, and accepted e-waste drop-off for homes and businesses across NYC." />
   <meta property="og:url" content="https://techcykel.com/" />
   <meta property="og:site_name" content="TechCykel" />
@@ -72,409 +71,260 @@
   <link rel="icon" href="/favicon.png">
   <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/brand.css">
-  <style>
-    :root{
-      --bg:#0c1117;
-      --panel:#121923;
-      --panel-2:#172130;
-      --text:#ffffff;
-      --muted:#b8c1cc;
-      --muted-2:#8fa0b3;
-      --green:#35d06d;
-      --green-soft:rgba(53,208,109,.13);
-      --blue:#2f8cff;
-      --blue-2:#00b7ff;
-      --blue-soft:rgba(47,140,255,.16);
-      --line:rgba(255,255,255,.09);
-      --shadow:0 24px 65px rgba(0,0,0,.42);
-    }
-
-    *{margin:0;padding:0;box-sizing:border-box;}
-    html{scroll-behavior:smooth;}
-
-    body{
-      font-family:'Inter',sans-serif;
-      background:var(--bg);
-      color:var(--text);
-      line-height:1.6;
-    }
-
-    a{text-decoration:none;color:inherit;}
-    .container{width:90%;max-width:1280px;margin:auto;}
-    .blue{color:var(--blue-2);} .green{color:var(--green);}
-
-    /* SECTIONS */
-    .section{padding:96px 0;}
-    .section.dark{background:#0a0f15;}
-    .section-title{text-align:center;margin-bottom:56px;}
-    .section-title h2{font-size:3rem;margin-bottom:14px;letter-spacing:-1.2px;line-height:1.1;}
-    .section-title p{color:var(--muted);max-width:760px;margin:auto;}
-
-    /* FORMS */
-    .form-card{
-      background:linear-gradient(180deg,#162131,#101722);
-      border:1px solid rgba(255,255,255,.09);
-      border-radius:28px;
-      padding:32px;
-      box-shadow:var(--shadow);
-    }
-    .form-card h2,.form-card h3{font-size:1.65rem;line-height:1.18;margin-bottom:10px;}
-    .form-card p{font-size:.95rem;color:var(--muted);margin-bottom:24px;}
-    .form-group{margin-bottom:15px;}
-    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
-    label{display:block;font-size:.83rem;color:#cfe3f7;margin-bottom:7px;font-weight:700;}
-    input,select,textarea{
-      width:100%;background:#0b1118;border:1px solid rgba(255,255,255,.11);color:#fff;padding:14px 15px;border-radius:13px;font-size:.94rem;outline:none;
-    }
-    input:focus,select:focus,textarea:focus{border-color:rgba(47,140,255,.65);box-shadow:0 0 0 3px rgba(47,140,255,.12);}
-    textarea{min-height:116px;resize:vertical;}
-    .submit-btn{width:100%;background:linear-gradient(135deg,var(--blue),var(--green));color:#041018;border:none;padding:16px;border-radius:14px;font-weight:900;cursor:pointer;font-size:1rem;margin-top:6px;}
-    .fine-print{font-size:.83rem!important;color:var(--muted-2)!important;margin-top:14px!important;margin-bottom:0!important;}
-    .hidden-honeypot{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important;}
-
-    /* SERVICES */
-    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
-    .service-card{background:linear-gradient(180deg,var(--panel),#0f1620);border:1px solid rgba(255,255,255,.07);padding:32px;border-radius:24px;transition:.25s;min-height:305px;}
-    .service-card:hover{transform:translateY(-6px);border-color:rgba(47,140,255,.45);}
-    .service-icon{width:66px;height:66px;background:var(--blue-soft);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;margin-bottom:22px;}
-    .service-card h3{margin-bottom:12px;font-size:1.3rem;line-height:1.25;}
-    .service-card p{color:var(--muted);margin-bottom:22px;font-size:.96rem;}
-    .service-card a{color:#8dccff;font-weight:750;}
-
-    /* DATA DESTRUCTION */
-    .split{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center;}
-    .info-panel{background:linear-gradient(180deg,var(--panel-2),#101722);border:1px solid rgba(255,255,255,.08);border-radius:28px;padding:38px;box-shadow:var(--shadow);}
-    .info-panel h2{font-size:2.55rem;line-height:1.1;margin-bottom:18px;letter-spacing:-1px;}
-    .info-panel p{color:#c8d2de;margin-bottom:22px;}
-    .process-box{display:grid;gap:18px;}
-    .process-step{padding:22px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.035);}
-    .process-step span{display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:11px;background:var(--blue-soft);color:#9bd2ff;font-weight:900;margin-bottom:12px;}
-    .process-step h4{margin-bottom:6px;font-size:1.05rem;}
-    .process-step p{color:var(--muted);font-size:.94rem;}
-
-    /* ACCEPTED */
-    .accepted-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
-    .accepted-card{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:32px;}
-    .accepted-card h3{font-size:1.35rem;margin-bottom:18px;}
-    .accepted-card ul{display:grid;gap:11px;color:#cbd6e2;padding-left:20px;}
-
-    /* DATA FORM AREA */
-    .single-form-wrap{max-width:784px;margin:auto;}
-
-    /* FOOTER */
-    footer{border-top:1px solid var(--line);padding:52px 0;background:#070b10;}
-    .footer-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:40px;}
-    footer h4{margin-bottom:16px;} footer p,footer a{color:var(--muted);font-size:.95rem;} footer a{display:block;margin-bottom:10px;}
-    .copyright{margin-top:48px;text-align:center;color:#778496;font-size:.88rem;}
-
-    @media(max-width:1180px){
-      .split,.accepted-grid,.footer-grid{grid-template-columns:1fr;}
-      .services-grid{grid-template-columns:repeat(2,1fr);}
-
-    }
-    @media(max-width:760px){
-      .section{padding:70px 0;}
-      .section-title h2,.info-panel h2{font-size:2.05rem;}
-      .services-grid,.form-row{grid-template-columns:1fr;}
-      .form-card,.info-panel{padding:24px;}
-    }
-  </style>
   <link rel="stylesheet" href="/assets/home.css">
   <script defer src="/assets/menu.js"></script>
 </head>
-<body>
-
+<body id="home">
   <nav class="topbar" aria-label="Main">
     <div class="shell navbar">
       <a class="wordmark" href="#home">Tech<span>Cykel</span></a>
       <div class="nav-items" id="links">
-        <a href="/equipment-evaluation/">Evaluate Equipment</a>
+        <a href="#contact">Request pickup</a>
         <a href="#services">Services</a>
-        <a href="#data-destruction">Data Destruction</a>
-        <a href="#free-pickup">Pickup &amp; Drop-Off</a>
+        <a href="#free-pickup">Accepted items</a>
+        <a href="#drop-off">Drop-off</a>
+        <a class="beta-shortcut" href="#evaluation">Equipment evaluation (beta)</a>
       </div>
-      <a class="nav-service" href="#contact">Request Service</a>
-      <a class="mobile-eval" href="/equipment-evaluation/">Evaluate</a>
+      <a class="call" href="tel:+17183006739">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A20 20 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.7 3.4a2 2 0 0 1-.5 2.1L8 10.5a16 16 0 0 0 5.5 5.5l1.3-1.3a2 2 0 0 1 2.1-.5l3.4.7a2 2 0 0 1 1.7 2Z"/></svg>
+        <span>718-300-6739</span>
+      </a>
       <button class="menu" type="button" aria-controls="links" aria-expanded="false" aria-label="Menu">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
     </div>
   </nav>
-  <main>
-    <section class="hero" id="home" aria-labelledby="intro">
-      <div class="shell showcase">
-        <div class="intro">
-          <div class="overline">Free equipment evaluation</div>
-          <h1 id="intro">What’s your<br><span>tech worth?</span></h1>
-          <p>Snap a photo of the label or enter a model number. Check resale value when sales data is available and compare your options for reuse or recycling.</p>
-          <div class="hero-buttons">
-            <a class="primary-btn" href="/equipment-evaluation/">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3M2 12h20M7 8h10M7 16h6"/></svg>Evaluate Equipment
-            </a>
-            <a class="secondary-btn" href="#contact">Request Pickup</a>
-          </div>
-        </div>
-        <div class="product" aria-hidden="true">
-          <img src="/assets/equipment.webp" width="1254" height="1254" alt="" fetchpriority="high">
-        </div>
-      </div>
-    </section>
-    <div class="rail">
-      <div class="shell pathways">
-        <a href="#data-destruction">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c4 3 8 4 11 4v8c0 7-5 11-11 14C10 26 5 22 5 15V7c3 0 7-1 11-4Z"/><path d="m11 15 3 3 7-7"/></svg>
-          <div><strong>Secure data destruction</strong><span>On-site service for drives and documents</span></div>
-        </a>
-        <a href="#contact">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 24H3V7h17v17H11m9-13h5l4 6v7h-2m-7 0h1m-1-7h9"/><circle cx="8" cy="24" r="3"/><circle cx="24" cy="24" r="3"/></svg>
-          <div><strong>NYC e-waste pickup</strong><span>Free for qualifying electronics</span></div>
-        </a>
-        <a href="#free-pickup">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M27 13c0 8-11 16-11 16S5 21 5 13a11 11 0 0 1 22 0Z"/><circle cx="16" cy="13" r="4"/></svg>
-          <div><strong>Mount Vernon drop-off</strong><span>Call ahead for directions and access</span></div>
-        </a>
-      </div>
-    </div>
-    <section id="contact" aria-labelledby="pickup-title">
-      <div class="form-card">
-        <h2 id="pickup-title">Schedule a Pickup</h2>
-        <p>Request e-waste pickup, drop-off, mobile data destruction, secure document destruction, or IT asset disposal services.</p>
 
+  <main class="shell">
+    <div class="hero split">
+      <section class="panel pickup" id="contact" aria-labelledby="pickup-title">
+        <p class="eyebrow">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>
+          NYC &amp; Mount Vernon
+        </p>
+        <h1 id="pickup-title">Request a pickup</h1>
+        <p>Free pickup for qualifying home and office electronics.</p>
         <form name="general-service-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="general-service-request">
           <div class="hidden-honeypot" aria-hidden="true"><input name="bot-field" tabindex="-1" autocomplete="off"></div>
 
-          <div class="form-group">
-            <input name="full-name" type="text" aria-label="Full Name" placeholder="Full Name" required>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pickup-name">Full name</label>
+              <input id="pickup-name" name="full-name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="pickup-phone">Phone number</label>
+              <input id="pickup-phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
           </div>
-
-          <div class="form-group">
-            <input name="email" type="email" aria-label="Email Address" placeholder="Email Address" required>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pickup-email">Email address</label>
+              <input id="pickup-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="pickup-service">Service</label>
+              <select id="pickup-service" name="service" required>
+                <option>E-Waste Pickup</option>
+                <option>E-Waste Drop-Off</option>
+                <option>Mobile Data Destruction</option>
+                <option>Secure Document Destruction</option>
+                <option>IT Asset Disposal (ITAD)</option>
+                <option>Business / Bulk Electronics Pickup</option>
+              </select>
+            </div>
           </div>
-
           <div class="form-group">
-            <input name="phone" type="tel" aria-label="Phone Number" placeholder="Phone Number" required>
+            <label for="pickup-address">Pickup address or drop-off city</label>
+            <input id="pickup-address" name="pickup-address" type="text" placeholder="Street address, city, ZIP" required>
           </div>
-
           <div class="form-group">
-            <input aria-label="Pickup address or drop-off city" name="pickup-address" data-compact="Address or drop-off city" type="text" placeholder="Pickup / Service Address or Drop-Off City" required>
+            <label for="pickup-details">Item details <span>(optional)</span></label>
+            <textarea id="pickup-details" name="message" rows="2" placeholder="e.g. 3 laptops and 2 monitors"></textarea>
           </div>
-
-          <div class="form-group">
-            <select name="service" aria-label="Service" required>
-              <option value="">Select Service</option>
-              <option>E-Waste Pickup</option>
-              <option>E-Waste Drop-Off</option>
-              <option>Mobile Data Destruction</option>
-              <option>Secure Document Destruction</option>
-              <option>IT Asset Disposal (ITAD)</option>
-              <option>Business / Bulk Electronics Pickup</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <textarea aria-label="Equipment details" name="message" data-compact="What items do you need picked up or handled?" placeholder="Tell us what electronics, drives, documents, or equipment you need handled..."></textarea>
-          </div>
-
-          <button class="submit-btn" type="submit">Submit Request</button>
-          <p class="fine-print">Pickup and service details are confirmed after review.</p>
+          <button class="primary-btn" type="submit">Send request
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+          </button>
+          <p class="fine-print">We’ll confirm timing and any fees with you.</p>
         </form>
-      </div>
+      </section>
+
+      <section class="panel evaluation" id="evaluation" aria-labelledby="evaluation-title">
+        <div class="evaluation-copy">
+          <p class="eyebrow">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3M2 12h20M7 8h10M7 16h6"/></svg>
+            Private beta
+          </p>
+          <h2 id="evaluation-title">Evaluate equipment</h2>
+          <p>Explore resale and recycling options with a model number or label photo. Pricing is limited during testing.</p>
+          <button class="secondary-btn" type="button" id="show-example" aria-haspopup="dialog" aria-controls="example" hidden>
+            Preview an evaluation
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+          </button>
+        </div>
+        <div class="product"><img src="/assets/equipment.webp" width="1254" height="1254" alt="" fetchpriority="high"></div>
+      </section>
+    </div>
+
+    <section class="trio services" id="services" aria-label="Services">
+      <a class="service" href="it-asset-disposal-nyc.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4 0v-4M6 7h5"/></svg>
+        <div><h2>IT asset disposal</h2><p>Retire office equipment in bulk.</p></div>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
+      <a class="service" href="#data-destruction">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c3 2 5 3 9 3v6c0 5-4 9-9 11-5-2-9-6-9-11V5c4 0 6-1 9-3Z"/><path d="m8 12 3 3 5-6"/></svg>
+        <div><h2>Data destruction</h2><p>On-site drive and paper destruction.</p></div>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
+      <a class="service" href="#drop-off">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>
+        <div><h2>Mount Vernon drop-off</h2><p>Get the address and call ahead.</p></div>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </a>
     </section>
 
-  <section class="section dark" id="services">
-    <div class="container">
-      <div class="section-title">
-        <h2>Electronics recycling and data services</h2>
-      </div>
-
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h12v11H6zm2 0V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg></div>
-          <h3>Mobile Data Destruction</h3>
-          <p>Have hard drives, SSDs and other storage media destroyed at your home or office.</p>
-          <a href="mobile-data-destruction-nyc.html">View details</a>
-        </div>
-
-        <div class="service-card">
-          <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zm9 0v5h5M9 12h6m-6 4h4"/></svg></div>
-          <h3>Secure Document Destruction</h3>
-          <p>Arrange secure destruction of confidential paper records and archived files.</p>
-          <a href="secure-document-destruction-nyc.html">View details</a>
-        </div>
-
-        <div class="service-card">
-          <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l5 9-5 9H8l-5-9 5-9Zm-2 9h12m-4-4 4 4-4 4"/></svg></div>
-          <h3>IT Asset Disposal, Pickup & Drop-Off</h3>
-          <p>Schedule a pickup for qualifying electronics or bring equipment to our Mount Vernon location.</p>
-          <a href="e-waste-pickup-nyc.html">View pickup/drop-off details</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="data-destruction">
-    <div class="container split">
-      <div class="info-panel">
-        <h2>On-site data destruction</h2>
-        <p>We can destroy data on your premises before the equipment leaves your control. Tell us which devices or paper records need secure handling and whether you need documentation.</p>
-        <p>Qualifying electronics pickup is free. Data destruction, document destruction and special handling have separate fees.</p>
-        <a href="#data-form" class="primary-btn">Request Data Destruction</a>
-      </div>
-
-      <div class="process-box">
-        <div class="process-step">
-          <span>1</span>
-          <h4>Tell us what needs to be handled</h4>
-          <p>Submit the service address, item type, estimated quantity, and whether you need mobile data destruction, document destruction, or e-waste pickup.</p>
-        </div>
-        <div class="process-step">
-          <span>2</span>
-          <h4>We confirm the service plan</h4>
-          <p>We review the request, confirm pricing if data or document destruction is needed, and schedule the pickup or on-site service window.</p>
-        </div>
-        <div class="process-step">
-          <span>3</span>
-          <h4>Data is addressed before disposal</h4>
-          <p>Sensitive data and documents are handled first. Electronics are then collected and routed toward reuse, refurbishment, or responsible recycling.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section dark" id="free-pickup">
-    <div class="container">
-      <div class="section-title">
-        <h2>Pickup &amp; drop-off</h2>
-        <p id="service-areas">We serve homes and businesses across the Bronx, Manhattan, Brooklyn, Queens, Staten Island, Mount Vernon and nearby areas.</p>
-      </div>
-
-      <div class="accepted-grid">
-        <div class="accepted-card">
-          <h3>Data-Bearing Devices</h3>
+    <section class="section" id="free-pickup" aria-labelledby="accepted-title">
+      <h2 id="accepted-title">What we accept</h2>
+      <p id="service-areas">We serve all five NYC boroughs, Mount Vernon and nearby communities.</p>
+      <div class="trio accepted-grid">
+        <div class="panel">
+          <h3>Computers &amp; storage</h3>
           <ul>
-            <li>Laptops and desktop computers</li>
-            <li>Hard drives, SSDs, and external drives</li>
-            <li>Servers and network storage devices</li>
+            <li>Laptops and desktops</li>
+            <li>Hard drives, SSDs and external drives</li>
+            <li>Servers and network storage</li>
             <li>Tablets and smartphones</li>
           </ul>
         </div>
-        <div class="accepted-card">
-          <h3>Other Electronics</h3>
+        <div class="panel">
+          <h3>Other electronics</h3>
           <ul>
             <li>Monitors and displays</li>
             <li>Printers and scanners</li>
-            <li>Routers, modems, keyboards, and mice</li>
-            <li>Cables, peripherals, and small electronics</li>
+            <li>Routers and modems</li>
+            <li>Keyboards, mice and cables</li>
           </ul>
         </div>
-        <div class="accepted-card">
-          <h3>Drop-Off Location</h3>
-          <ul>
-            <li>250 E Sandford Blvd, Office 5</li>
-            <li>Mount Vernon, NY</li>
-            <li>Call <a href="tel:+17183006739">718-300-6739</a> before drop-off or when you arrive.</li>
-            <li><a href="mailto:ejoraa.s@techcykel.com">ejoraa.s@techcykel.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <p class="pickup-tip"><strong>Before your pickup</strong> &nbsp; List each item and quantity, flag any devices that need data destruction, and mention stairs, elevators or loading dock access.</p>
-    </div>
-  </section>
-
-  <section class="section" id="data-form" aria-labelledby="destruction-title">
-    <div class="container">
-      <div class="single-form-wrap">
-        <div class="form-card">
-          <h2 id="destruction-title">Request Data or Document Destruction</h2>
-          <p>Tell us what needs to be destroyed, how much you have and where you need service.</p>
-
-          <form name="data-destruction-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
-            <input type="hidden" name="form-name" value="data-destruction-request">
-            <div class="hidden-honeypot" aria-hidden="true"><input name="bot-field" tabindex="-1" autocomplete="off"></div>
-
-            <div class="form-row">
-              <div class="form-group"><label for="destruction-full-name">Full Name</label><input id="destruction-full-name" name="full-name" type="text" aria-label="Full Name" placeholder="Full Name" required></div>
-              <div class="form-group"><label for="destruction-company">Company / Organization</label><input id="destruction-company" name="company" type="text" placeholder="Optional"></div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group"><label for="destruction-email">Email</label><input id="destruction-email" name="email" type="email" aria-label="Email Address" placeholder="Email Address" required></div>
-              <div class="form-group"><label for="destruction-phone">Phone</label><input id="destruction-phone" name="phone" type="tel" aria-label="Phone Number" placeholder="Phone Number" required></div>
-            </div>
-
-            <div class="form-group"><label for="destruction-service-address">Service Address</label><input id="destruction-service-address" name="service-address" type="text" placeholder="Street address, city, ZIP" required></div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="destruction-service-needed">Service Needed</label>
-                <select id="destruction-service-needed" name="service-needed" required>
-                  <option value="">Select service</option>
-                  <option>Mobile Data Destruction</option>
-                  <option>Secure Document Destruction</option>
-                  <option>Both Data & Document Destruction</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="destruction-material-type">Material Type</label>
-                <select id="destruction-material-type" name="material-type" required>
-                  <option value="">Select material type</option>
-                  <option>Hard Drives / SSDs</option>
-                  <option>Laptops / Desktops</option>
-                  <option>Paper Documents</option>
-                  <option>Mixed Devices / Documents</option>
-                  <option>Not Sure</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group"><label for="destruction-estimated-quantity">Estimated Quantity</label><input id="destruction-estimated-quantity" name="estimated-quantity" data-compact="e.g. 5 drives, 2 boxes" type="text" placeholder="Example: 5 drives, 2 laptops, 3 boxes" required></div>
-              <div class="form-group">
-                <label for="destruction-timeframe">Preferred Timeframe</label>
-                <select id="destruction-timeframe" name="timeframe">
-                  <option value="">Select timeframe</option>
-                  <option>ASAP</option>
-                  <option>Within 1 week</option>
-                  <option>Flexible</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-group"><label for="destruction-notes">Notes</label><textarea id="destruction-notes" name="notes" placeholder="Add access details, business hours, or anything we should know..."></textarea></div>
-            <button class="submit-btn" type="submit">Submit Data Destruction Request</button>
-            <p class="fine-print">Pricing and scheduling are confirmed after review.</p>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-  </main>
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div id="about">
-          <a class="wordmark" href="#home">Tech<span>Cykel</span></a>
-          <p>Electronics recycling and secure data destruction for NYC and Mount Vernon.</p>
-        </div>
-        <div>
-          <h4>Services</h4>
-          <a href="/equipment-evaluation/">Evaluate Equipment</a>
-          <a href="mobile-data-destruction-nyc.html">Mobile Data Destruction</a>
-          <a href="secure-document-destruction-nyc.html">Secure Document Destruction</a>
-          <a href="it-asset-disposal-nyc.html">ITAD, Pickup & Drop-Off</a>
-          <a href="#contact">Schedule a Pickup</a>
-        </div>
-        <div>
-          <h4>Contact</h4>
+        <div class="panel" id="drop-off">
+          <h3>Drop-off location</h3>
+          <address>250 E Sandford Blvd, Office 5<br>Mount Vernon, NY 10550</address>
+          <p>Call before you visit to arrange access.</p>
           <a href="tel:+17183006739">718-300-6739</a>
-          <a href="mailto:ejoraa.s@techcykel.com">ejoraa.s@techcykel.com</a>
-          <a href="#free-pickup">Mount Vernon drop-off details</a>
         </div>
       </div>
-      <div class="copyright">© 2026 TechCykel. All rights reserved. Service details subject to review and availability.</div>
+      <a class="more" href="e-waste-pickup-nyc.html">Pickup eligibility and service details <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="section split" id="data-destruction" aria-labelledby="destruction-title">
+      <div class="destruction-copy">
+        <h2 id="destruction-title">Secure data &amp; document destruction</h2>
+        <p>Need sensitive material destroyed before equipment leaves your site? Request on-site service for drives, devices or paper records.</p>
+        <p>Destruction and special handling are priced separately from pickup. Tell us if you need documentation or have building access requirements.</p>
+        <a class="more" href="mobile-data-destruction-nyc.html">Mobile data destruction <span aria-hidden="true">→</span></a>
+        <a class="more" href="secure-document-destruction-nyc.html">Document destruction <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="panel" id="data-form">
+        <h3>Service request</h3>
+        <form name="data-destruction-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="data-destruction-request">
+          <div class="hidden-honeypot" aria-hidden="true"><input name="bot-field" tabindex="-1" autocomplete="off"></div>
+
+          <div class="form-row">
+            <div class="form-group"><label for="destruction-full-name">Full name</label><input id="destruction-full-name" name="full-name" type="text" autocomplete="name" required></div>
+            <div class="form-group"><label for="destruction-company">Company (optional)</label><input id="destruction-company" name="company" type="text" autocomplete="organization"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group"><label for="destruction-email">Email</label><input id="destruction-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="form-group"><label for="destruction-phone">Phone</label><input id="destruction-phone" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+
+          <div class="form-group"><label for="destruction-service-address">Service address</label><input id="destruction-service-address" name="service-address" type="text" placeholder="Street address, city, ZIP" required></div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="destruction-service-needed">Service needed</label>
+              <select id="destruction-service-needed" name="service-needed" required>
+                <option value="">Select service</option>
+                <option>Mobile Data Destruction</option>
+                <option>Secure Document Destruction</option>
+                <option>Both Data &amp; Document Destruction</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="destruction-material-type">Material type</label>
+              <select id="destruction-material-type" name="material-type" required>
+                <option value="">Select material type</option>
+                <option>Hard Drives / SSDs</option>
+                <option>Laptops / Desktops</option>
+                <option>Paper Documents</option>
+                <option>Mixed Devices / Documents</option>
+                <option>Not Sure</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group"><label for="destruction-estimated-quantity">Estimated quantity</label><input id="destruction-estimated-quantity" name="estimated-quantity" type="text" placeholder="e.g. 5 drives, 2 boxes" required></div>
+            <div class="form-group">
+              <label for="destruction-timeframe">Timeframe (optional)</label>
+              <select id="destruction-timeframe" name="timeframe">
+                <option value="">Select timeframe</option>
+                <option>ASAP</option>
+                <option>Within 1 week</option>
+                <option>Flexible</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group"><label for="destruction-notes">Notes (optional)</label><textarea id="destruction-notes" name="notes" placeholder="Office hours, building access or documentation needs"></textarea></div>
+          <button class="submit-btn" type="submit">Request destruction service</button>
+          <p class="fine-print">Pricing and scheduling are confirmed after review.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-content">
+      <div id="about">
+        <a class="wordmark" href="#home">Tech<span>Cykel</span></a>
+        <p>Electronics recycling in NYC and Mount Vernon</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:ejoraa.s@techcykel.com">ejoraa.s@techcykel.com</a>
+        <a href="tel:+17183006739">718-300-6739</a>
+      </div>
+      <a class="secondary-btn" href="#contact">Request pickup <span aria-hidden="true">↑</span></a>
     </div>
+    <p class="shell copyright">© 2026 TechCykel. All rights reserved.</p>
   </footer>
 
+  <dialog id="example" class="panel" aria-labelledby="example-title">
+    <button type="button" id="close-example" aria-label="Close example" autofocus>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+    </button>
+    <p class="eyebrow">Sample evaluation</p>
+    <h2 id="example-title">Apple iPad mini A1432</h2>
+    <p>16 GB Wi-Fi · Working · Good condition · Unlocked</p>
+    <div class="sales">
+      <h3>Historical resale range</h3>
+      <p class="amount">$30–$38</p>
+      <p>Before shipping and fees. Actual proceeds may vary.</p>
+      <details>
+        <summary>View two completed Swappa sales</summary>
+        <a href="https://swappa.com/listing/view/LAJP47630" target="_blank" rel="noopener noreferrer">Sept. 8, 2026 · $30 <span aria-hidden="true">↗</span></a>
+        <a href="https://swappa.com/listing/view/LADT53977" target="_blank" rel="noopener noreferrer">Apr. 22, 2026 · $38 <span aria-hidden="true">↗</span></a>
+      </details>
+    </div>
+    <h3>Consider selling it intact</h3>
+    <p>Check which apps still work and mention any limitations in your listing. Compare what you’d keep after fees with a local sale.</p>
+    <div class="example-access">
+      <p id="access-note">Equipment submissions are in private testing.</p>
+      <a class="secondary-btn" id="tester-link" href="/equipment-evaluation/" hidden>Open evaluator</a>
+    </div>
+  </dialog>
 </body>
 </html>

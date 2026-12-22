@@ -15,11 +15,39 @@ document.addEventListener('keydown', event => {
   }
 })
 
-// Keep long example text readable on narrow phones.
-const narrow = window.matchMedia('(max-width: 500px)')
-for (const field of document.querySelectorAll('[data-compact]')) {
-  const full = field.placeholder
-  const update = () => { field.placeholder = narrow.matches ? field.dataset.compact : full }
-  update()
-  narrow.addEventListener('change', update)
+// Serve the example without running an evaluation or sending any form data.
+const example = document.getElementById('example')
+const preview = document.getElementById('show-example')
+const testerLink = document.getElementById('tester-link')
+const accessNote = document.getElementById('access-note')
+const privateNote = accessNote.textContent
+
+async function checkAccess() {
+  testerLink.hidden = true
+  accessNote.textContent = privateNote
+  try {
+    const response = await fetch('/evaluate', {cache:'no-store', signal:AbortSignal.timeout(4500)})
+    if (!response.ok) return
+    const status = await response.json()
+    if (status.ready !== true || status.schema_version !== '1') return
+    if (status.gate === true) {
+      accessNote.textContent = 'Invited testers can continue with a private code.'
+      testerLink.textContent = 'Open private beta'
+    } else if (status.gate === false && ['localhost','127.0.0.1','[::1]'].includes(location.hostname)) {
+      accessNote.textContent = 'This local demo uses built-in examples and rules.'
+      testerLink.textContent = 'Open local demo'
+    } else return
+    testerLink.hidden = false
+  } catch {
+    // The sample still works on a static host or when the function is unavailable.
+  }
+}
+
+if (typeof example.showModal === 'function') {
+  preview.hidden = false
+  preview.addEventListener('click', () => {
+    example.showModal()
+    checkAccess()
+  })
+  document.getElementById('close-example').addEventListener('click', () => example.close())
 }
