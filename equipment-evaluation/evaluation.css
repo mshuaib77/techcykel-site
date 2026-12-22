@@ -90,3 +90,15 @@ input[type=checkbox]{accent-color:var(--mint);width:20px;height:20px;flex-shrink
   .progress li+li:before{width:8px;margin-inline:1px}.progress li{font-size:.77rem}
   .actions button{width:100%}.photos{grid-template-columns:1fr}.drop{min-height:100px}
 }
+
+/* A read-only example keeps the page useful when submissions are closed. */
+#beta-preview .sample-label { color: var(--mint); font-weight: 650; font-size: .87rem }
+#beta-preview h2 { margin: 8px 0; line-height: 1.2; letter-spacing: -.035em }
+#beta-preview h3 { font-size: 1.06rem; margin-bottom: 6px }
+#beta-preview .panel p:not(.sample-label,.amount) { color: var(--dim); font-size: .96rem }
+#beta-preview .sales { margin: 22px 0; padding: 18px; background: #0b2531; border: 1px solid #244654; border-radius: 12px }
+#beta-preview .amount { font-size: 1.9rem; font-weight: 700; color: var(--mint); letter-spacing: -.04em }
+#beta-preview .sales summary, #beta-preview a { color: var(--cyan) }
+#beta-preview .sales summary, #beta-preview .sales a { margin-top: 10px; font-size: .92rem }
+#beta-preview .sales a { display: block; width: fit-content }
+#beta-preview .help { text-align: center }

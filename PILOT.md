@@ -8,7 +8,9 @@ The hosted private visual preview runs the same rules inside the browser. It sho
 
 ## Homepage check
 
-Look for the pickup form first, followed on phones by the evaluation panel. Open **Preview an evaluation**. The sample stays available even when the evaluator is off. A ready, gated preview offers **Open private beta**. The local Node preview offers **Open local demo**. The sample itself never runs an evaluation or submits form details.
+Check the introduction and evaluation card on the left and the full pickup form on the right. On phones, the introduction comes first, then pickup, then evaluation. Verify the drop-off address, pickup coverage and phone number below.
+
+Choose **Open evaluator**. The local preview opens the equipment form directly. A gated preview requires an invitation code. When submissions are disabled or the service is unavailable, the page shows a labeled historical example and a link back to the pickup form.
 
 ## Test the existing Netlify project
 
@@ -29,11 +31,11 @@ Look for the pickup form first, followed on phones by the evaluation panel. Open
 
 ## What was checked
 
-On December 20, 2026, the Windows download was prepared with a dependency-free Node preview. Local checks used Node 24 and Netlify CLI 27.31.0 in offline mode. From the project root use `node --test` to repeat the 21 automated checks. For a second local check stop the Node preview, then run `node build.mjs` followed by `netlify dev --offline`. Keep new public pages on the allowlist in `build.mjs`. The build regenerates `dist`.
+On December 20, 2026, the Windows download was prepared with a dependency-free Node preview. Local checks used Node 24 and Netlify CLI 27.31.0 in offline mode. From the project root use `node --test` to run the automated checks. For a second local check stop the Node preview, then run `node build.mjs` followed by `netlify dev --offline`. Keep new public pages on the allowlist in `build.mjs`. The build regenerates `dist`.
 
 | Check | Result |
 | --- | --- |
-| Browser UI | Desktop example from the homepage to reviewed sales. The original pickup form follows the three-service bar. The separate data destruction form leads straight to the footer. The preview accepted a sample pickup without sending any data. Phone layouts checked at 320, 390 and 400 CSS pixels. |
+| Browser UI | Desktop example from the homepage to reviewed sales. The separate data destruction form leads straight to the footer. The preview accepted a sample pickup without sending any data. Phone layouts checked at 320, 390 and 400 CSS pixels. |
 | Browser photo processing | Synthetic label identified. Two conflicting images and text-plus-image disagreement led to confirmation. Device correction changed the questions. |
 | Local server and Netlify CLI | Multipart requests, valid and invalid cases, evidence expiration tests, unknown capacity, Dell guidance, asset paths, original service pages and separation of developer files. |
 | Optional n8n | Exported Code nodes exercised with simulated provider responses. No n8n Cloud, Airtable or paid AI execution. |

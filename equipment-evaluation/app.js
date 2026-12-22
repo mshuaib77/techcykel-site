@@ -47,6 +47,12 @@ function status(message=''){
   }
   sync()
 }
+function showSample(note) {
+  document.querySelector('.progress').hidden = true
+  $('equipment').hidden = true
+  $('preview-note').textContent = note
+  $('beta-preview').hidden = false
+}
 async function start() {
   try {
     if(privatePreview) config={mode:'reference',vision:false,gate:false,ready:true}
@@ -55,7 +61,7 @@ async function start() {
       if(!res.ok) throw new Error()
       config=await res.json()
     }
-    if(!config.ready) return error('Private testing is not enabled on this deployment. Please use the invitation link from TechCykel.')
+    if(!config.ready) return showSample('Submissions are in private testing. Here’s an example using completed sales.')
     $('gate').hidden=!config.gate
     $('code').required=!!config.gate
     $('privacy').textContent=config.vision?
@@ -64,7 +70,7 @@ async function start() {
     available=true
     sync()
   } catch {
-    error('The evaluation service is unavailable. Reload the page or use the local preview server.')
+    showSample('The evaluator is temporarily unavailable. You can still view a sample below or reload to try again.')
   }
 }
 function selectOptions(target, options){
