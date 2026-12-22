@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evaluate Equipment | TechCykel</title>
+  <meta name="description" content="Identify electronics by label or model and compare resale, wholesale, parts and recycling options.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://techcykel.com/equipment-evaluation/">
+  <link rel="icon" href="/favicon.png">
+  <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/brand.css">
+  <link rel="stylesheet" href="/equipment-evaluation/evaluation.css">
+  <script type="module" src="/equipment-evaluation/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell navbar">
+      <a class="wordmark" href="/">Tech<span>Cykel</span></a>
+      <a class="home-link" href="/">Back to home</a>
+    </div>
+  </header>
+  <main>
+    <ol class="progress" aria-label="Evaluation progress">
+      <li aria-current="step"><b>1</b>Equipment</li>
+      <li><b>2</b>Details</li>
+      <li><b>3</b>Result</li>
+    </ol>
+    <noscript>Turn on JavaScript to identify a model or use the service request on our homepage.</noscript>
+    <div id="error" role="alert" hidden tabindex="-1"></div>
+    <div class="busy" role="status" id="busy" hidden><i aria-hidden="true"></i><span></span></div>
+    <section id="equipment">
+      <h1 tabindex="-1">What are you evaluating?</h1>
+      <p class="lead">Enter a model, add a photo, or use both. Start with one device.</p>
+      <form id="intake" class="panel">
+        <fieldset>
+          <div id="gate" hidden>
+            <label for="code">Private test code</label>
+            <input id="code" type="password" autocomplete="off" maxlength="128" placeholder="Enter your invitation code">
+          </div>
+          <label for="text">Equipment name or model</label>
+          <input id="text" maxlength="120" placeholder="e.g. Dell PowerConnect 5524" autocomplete="off" spellcheck="false">
+          <div class="examples">
+            <span>Try a model</span>
+            <button type="button" data-example="Apple iPad mini A1432">iPad mini A1432</button>
+            <button type="button" data-example="Dell OptiPlex 3090 Micro">OptiPlex 3090 Micro</button>
+          </div>
+          <div class="line">Photos <span>Optional with text</span></div>
+          <div class="photos">
+            <div class="slot">
+              <label class="drop" for="label_photo">
+                <input type="file" id="label_photo" accept="image/jpeg,image/png,image/webp" aria-label="Choose label photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H4a1 1 0 0 0-1 1v4m13-5h4a1 1 0 0 1 1 1v4M3 16v4a1 1 0 0 0 1 1h4m13-5v4a1 1 0 0 1-1 1h-4M7 8v8m3-8v8m4-8v8m3-8v8"/></svg>
+                <img alt="Label preview" hidden>
+                <strong>Add label photo</strong><small>Show the model number</small>
+              </label>
+              <button type="button" class="remove" aria-label="Remove label photo" hidden>Remove</button>
+            </div>
+            <div class="slot">
+              <label class="drop" for="item_photo">
+                <input type="file" id="item_photo" accept="image/jpeg,image/png,image/webp" aria-label="Choose whole item photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h4l2-3h6l2 3h4a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4"/></svg>
+                <img alt="Whole item preview" hidden>
+                <strong>Add item photo</strong><small>Show the whole device</small>
+              </label>
+              <button type="button" class="remove" aria-label="Remove whole item photo" hidden>Remove</button>
+            </div>
+          </div>
+          <p class="hint">JPEG, PNG or WebP, up to 12 MB each. Cover serial numbers, barcodes and personal details.</p>
+          <p id="privacy" class="privacy"></p>
+          <label id="permission" hidden><input type="checkbox" id="consent"> I agree to send these images to n8n and OpenAI for this identification.</label>
+          <button type="submit" id="identify" class="primary-btn wide" disabled>Identify equipment</button>
+        </fieldset>
+      </form>
+      <details class="help"><summary>How accurate is the estimate?</summary>
+        <p>We only show dollar amounts for matching, reviewed evidence. This pilot has one priced example, a working 16 GB iPad mini A1432 in good condition with no lock. Other items receive condition-based guidance. A missing estimate never means zero value.</p>
+      </details>
+    </section>
+    <section id="details" hidden>
+      <h1 tabindex="-1">Check the details</h1>
+      <p class="lead">Correct the model if needed. Answer what you know.</p>
+      <form class="panel" id="review">
+        <fieldset>
+          <div id="identity-hint"></div>
+          <label for="name">Equipment name and model</label>
+          <input id="name" required maxlength="120" autocomplete="off" placeholder="Enter the full model from the label">
+          <label for="category">Equipment type</label>
+          <select id="category"></select>
+          <div id="questions" class="questions"></div>
+          <label class="checkline"><input id="confirmed" type="checkbox" required> I’ve checked the equipment name and model.</label>
+          <div class="actions">
+            <button type="button" class="secondary-btn" id="back">Back</button>
+            <button type="submit" class="primary-btn">Evaluate equipment</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+    <section id="result" hidden>
+      <h1 tabindex="-1">Your evaluation</h1>
+      <div id="report" class="panel"></div>
+      <div class="actions">
+        <button type="button" class="secondary-btn" id="edit">Edit details</button>
+        <button type="button" class="primary-btn" id="restart">Evaluate another item</button>
+      </div>
+      <details class="help">
+        <summary>Send feedback on this evaluation</summary>
+        <p>Share what was helpful or what we got wrong. The email draft won’t include photos or your answers.</p>
+        <label for="feedback">Your feedback</label>
+        <textarea id="feedback" maxlength="700" rows="3" placeholder="Leave out personal details."></textarea>
+        <a class="secondary-btn" id="mail" href="mailto:ejoraa.s@techcykel.com?subject=Equipment%20evaluation%20feedback">Open email draft</a>
+      </details>
+    </section>
+  </main>
+  <footer>TechCykel &nbsp;·&nbsp; <a href="/#contact">Request pickup</a> &nbsp;·&nbsp; <a href="/#free-pickup">Drop-off information</a></footer>
+</body>
+</html>
